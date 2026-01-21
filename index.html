@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meteo App</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+    <div class="card">
+        <h2>Meteo App 🌤️</h2>
+        <div class="search">
+            <input type="text" id="cityInput" placeholder="Inserisci città (es. Milano)">
+            <button id="searchBtn">Cerca</button>
+        </div>
+        <div class="weather" id="weatherInfo" style="display: none;">
+            <h2 id="cityName">Città</h2>
+            <h1 id="temp">20°C</h1>
+            <p id="description">Sereno</p>
+        </div>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>

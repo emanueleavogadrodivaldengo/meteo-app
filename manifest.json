@@ -1,0 +1,10 @@
+{
+  "name": "Meteo App ITS",
+  "short_name": "MeteoApp",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#222222",
+  "theme_color": "#00feba",
+  "description": "Applicazione meteo in Vanilla JS con Geocoding API.",
+  "icons": []
+}
